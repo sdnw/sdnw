@@ -6,9 +6,6 @@ Hello! Welcome to my GitHub 👋
 
 Full-stack developer, always learning and pushing the boundaries of Web Development!
 
-* ✉️  You can contact me at [stevendawn98@gmail.com](mailto:stevendawn98@gmail.com)
-* 🌐  Check out my portfolio site https://portfolio-sdawn.vercel.app/
-
 ### Skills
 
 
